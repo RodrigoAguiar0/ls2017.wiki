@@ -7,20 +7,21 @@ Maven - Controle de bibliotecas e de projeto, além de uma ferramenta completa d
 Git - Ferramenta de controle de versão, controla os diversos artefatos produzidos durante o processo de desenvolvimento de um sistema de informação, além do seu estado durante todas as alterações. O uso dela é sugerido quando o controle de versão é necessário, e os arquivos devem ser guardados em um repositório remoto e local com todo o controle de versão em cada um deles.  
 Java - Linguagem orientada a objetos que roda sobre o JVM, uma máquina virtual, permitindo que a linguagem seja usada em uma variedade grande de sistemas diferentes, já que não depende do sistema operacional para rodar. Ela tem a finalidade de abstrair a linguagem de máquina para linguagem entendível humana, para que assim nós possamos conduzir a máquina a fazer alguma tarefa. Deve ser usada quando a necessidade de portabilidade é grande, e a orientação a objetos é necessária.  
 Jenkins - Servidor de automação que provê uma variedade grande de plugins para a automatização de tarefas repetidas que os desenvolvedores geralmente tem que fazer "na mão'. Tem a finalidade de aumentar produtividade permitindo a centralização de serviços em um único servidor. Ela é indicada a qualquer time de desenvolvimento que deseja aumentar a produtividade e abstrair atividades cotidianas, além da integração de diversas ferramentas, permitindo integração e entrega contínua.  
-Intellij IDEA - 
-Spring
-Tomcat
-Oracle DB
-Microservices
-Docker
-Kotlin
-Go
-Apache Spark
-AWS Lambda
-Botmetric
-MySql
-PostgreSQL
-MicroProfile
-Kubernetes
-Apache Mesos
+Intellij IDEA - IDEs de diversas linguagens que facilitam a vida de programadores, já que diminuem fluxos e permitem maior produtividade no ambiente profissional.  
+Spring - Framework mais utilizado no meio Java, e possui diversos formatos adicionais, com foco em sistemas distribuídos, ou em inicio rápido do software em Java, formatos diferentes de arquiteturas e outras facilidades. Possui também certificações na área, para quem interessar produzir na área.  
+Tomcat - É um servidor web Java, ou seja, utilizado em aplicações que fazem o uso de Java como backend na web. Além disso, é um container de servlets. Ele também implementa as tecnologias JavaServer Pages e Java Servlet.  
+Oracle DB - Banco de dados da Oracle largamente utilizado no meio profissional. Ele possui diversos serviços de segurança adicional, além de ser um banco dos mais robustos presentes no mercado. Possui diversas certificações que podem ser adquiridas, e é relacional.  
+Microservices - Modelo de arquitetura baseado em um sistema com componentes bem pequenos, e sistema distribuidos, sendo extremamente escalável, e também complexo. Além disso, o desempenho é afetado pela sua implementação.  
+Docker - Sistema de conteiners e de gerenciamento de swarms largamente utilizado para a implementação de conteiners no mercado. Além disso, possui diversas imagens oficiais, permitindo a utilização de diversas tencnologias diretamente de lá.  
+Kotlin - Linguagem de programação desenvolvida e suportada pela JetBrains, e agora nativa no android, suportada pela google. A sua premissa é ser mais produtiva que o java pra programação android, além de ser uma linguagem com menos redigibilidade e fácil aprendizagem.  
+Go - Linguagem de programação criada pela google e lançada em código aberto e livre em 2009. É compilada e foca na programação com grande produtividade, além de ser uma linguagem de programação concorrente. Baseada em trabalhos feitos no sistema operacional chamado inferno.  
+Apache Spark - Framework de código fonte aberto para computação distribuída. Foi desenvolvido na universidade da California, e hoje é mantido pela Apache Software Foundation.  
+AWS Lambda - Permite execução de serviços sem gerenciamento de servidores, e esses servidores são providos pela Amazon. Ele é cobrado conforme o código é executado, não sendo cobrado caso não haja execução do sistema. Além disso, é extremamente escalável, e fácil de execução.  
+Botmetric - Gerencia de custos de cloud dos serviços que o cliente possuir, tanto na amazon quanto na azure, da microsoft.  
+MySql - Banco de dados relacional de código aberto que hoje pertence à oracle, e é largamente utilizado em aplicações menores, tanto no meio profissional quanto de pesquisa, pela sua simplicidade e pela abundância de conteúdo na internet.  
+PostgreSQL - Banco de dados relacional de código aberto robusto, muito utilizado no meio profissional pela sua robustez, e pela capacidade de gerenciamento de dados que ele oferece. Além disso, é utilizado no meio acadêmico também, para a introdução de estudantes a bancos de dados relacionais.  
+MicroProfile - Otimizador de Java para microsserviços enterprise, fornecendo inovações e fóruns buscando melhorar os sistemas e aprimorar o formato como essa arquitetura é implementada.  
+Kubernetes - Tecnologia open-source de aprimoramento de uso de conteiners, buscando escalabilidade, integração contínua e deploy contínuo, além de gerenciamento de todos os serviços de conteiner.  
+Apache Mesos - Tecnologia que abstrai dados de hardware para facilitar gerenciamento de datacenters e permitir escalabilidade através de um sistema distribuído.  
 ### (c) agora que já conhece provavelmente tecnologias antes “inexistentes”, escreva um parágrafo para responder a seguinte pergunta: Por que você usaria algumas das “novas” tecnologias?  
+R: As IDEs da intellij são sempre úteis pois estão entre as melhores do mercado para programação, os banco de dados descobertos são extremamente úteis para controle de dados e registro de dados. O Docker é ótimo para implementação de conteiners e utilização em DevOps em empresas. O Git é uma ótima opção para controle de configuração de um sistema sendo implementado. O MicroProfile é ótimo para o controle de aplicações com arquiteturas orientadas a microserviços, já que permite essa visão geral de todos eles.  
